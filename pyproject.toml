@@ -24,4 +24,4 @@ select = ["Q000"]
 inline-quotes = "double"
 
 [tool.setuptools.package-data]
-pony_lab = ["templates/**/*"]
+pony_lab = ["templates/**/*", "templates/**/.*"]
